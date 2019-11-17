@@ -4,18 +4,18 @@
   - `sudo -i`
 - OS version
   - `cat /etc/lsb-release` or
-  - lsb_release -a
+  - `lsb_release -a`
 - List installed.
-  - dpkg --list
+  - `dpkg --list`
 - Update any dependencies before installation
   - `apt-get update`
   - `apt-get upgrade`
 - Install a program
   - `apt-get install *program*`
 - Remove a program
-  - apt-get remove program-name
+  - `apt-get remove *program*`
 - Locate an executable
-  - `which pandoc`
+  - `which *program*`
 
 ## SSH
 - Check if on keyring.
@@ -29,7 +29,7 @@
 ## Disk utilization
 - Partitions
   - `df -h`
-  - fdisk
+  - `fdisk`
     - Just to look but don't touch...
     - `fdisk -l`
     - Do more...
