@@ -2,6 +2,9 @@
 ## Installation
 - Shell as root
   - `sudo -i`
+- OS version
+  - `cat /etc/lsb-release` or
+  - lsb_release -a
 - List installed.
   - dpkg --list
 - Remove a program
