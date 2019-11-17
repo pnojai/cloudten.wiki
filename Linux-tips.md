@@ -11,11 +11,11 @@
   - `apt-get update`
   - `apt-get upgrade`
 - Install a program
-  - `apt-get install _program_`
+  - `apt-get install` *program*
 - Remove a program
-  - `apt-get remove *program*`
+  - `apt-get remove` *program*
 - Locate an executable
-  - `which *program*`
+  - `which` *program*
 
 ## SSH
 - Check if on keyring.
