@@ -1,0 +1,3 @@
+* [GitKraken](https://www.gitkraken.com). My favorite Git tool.
+* [Git Dos and Don'ts](https://blog.axosoft.com/git-dos-donts/?utm_source=hs_email&utm_medium=email&utm_content=77490334&_hsenc=p2ANqtz-_83e9mCFK3nWB8sPWZ5kO0y1AK_VBmID1oOWAQ8tnkAn2MBy53wUrVS-2S-cyqLvD1gvWZsgY6VvLoLxOG9At_x0fhrw&_hsmi=77491253). Some starter advice from the makers of GitKraken.
+* [Branching model](https://nvie.com/posts/a-successful-git-branching-model/). A really clear diagram and explanation of how to branch.
