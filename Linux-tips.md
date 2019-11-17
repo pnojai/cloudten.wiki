@@ -11,7 +11,7 @@
   - `apt-get update`
   - `apt-get upgrade`
 - Install a program
-  - `apt-get install *program*`
+  - `apt-get install _program_`
 - Remove a program
   - `apt-get remove *program*`
 - Locate an executable
