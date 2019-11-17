@@ -7,6 +7,11 @@
   - lsb_release -a
 - List installed.
   - dpkg --list
+- Update any dependencies before installation
+  - `apt-get update`
+  - `apt-get upgrade`
+- Install a program
+  - `apt-get install *program*`
 - Remove a program
   - apt-get remove program-name
 - Locate an executable
