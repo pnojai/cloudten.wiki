@@ -11,9 +11,6 @@ Through this work we have come to value:
 That is, while there is value in the items on
 the right, we value the items on the left more.
 
-## Samples
-- [Your best Agile user story](https://www.alexandercowan.com/best-agile-user-story/)
-
 ## [12 Principles](http://agilemanifesto.org/principles.html)
 **Principles behind the Agile Manifesto**
 
@@ -47,3 +44,6 @@ emerge from self-organizing teams.
 - At regular intervals, the team reflects on how 
 to become more effective, then tunes and adjusts 
 its behavior accordingly.
+
+## Samples
+- [Your best Agile user story](https://www.alexandercowan.com/best-agile-user-story/)
