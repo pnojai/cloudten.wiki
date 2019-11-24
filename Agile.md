@@ -14,7 +14,7 @@ the right, we value the items on the left more.
 ## Samples
 - [Your best Agile user story](https://www.alexandercowan.com/best-agile-user-story/)
 
-## [12 Principles]()
+## [12 Principles](http://agilemanifesto.org/principles.html)
 **Principles behind the Agile Manifesto**
 
 - Our highest priority is to satisfy the customer
